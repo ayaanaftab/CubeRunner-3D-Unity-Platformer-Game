@@ -39,9 +39,9 @@ A 3D endless runner built in **Unity 6** where you guide **CubeGuy** across floa
 
 ## 📸 Screenshots
 
-![Gameplay 1](screenshots/screenshot1.png)
-![Gameplay 2](screenshots/screenshot2.png)
-![New World](screenshots/screenshot3.png)
+![Gameplay 1](screenshots/Screenshot 2026-06-18 141302.png)
+![Gameplay 2](screenshots/Screenshot 2026-06-18 141345.png)
+![New World](screenshots/Screenshot 2026-06-18 141447.png)
 
 ---
 
